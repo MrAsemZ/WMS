@@ -1,0 +1,16 @@
+<?php
+
+session_start();
+session_unset();
+session_destroy();
+
+header("Location: login.php");
+exit;
+
+///////////////////////////////////////////////////////////
+//Warehouse Managment System Developed By A'sem Al-Zaghal//
+//////////مشروع إدارة المخازن برمجة عاصم الزغل/////////////
+///////////////////////////////////////////////////////////
+
+?>
+
